@@ -1,3 +1,5 @@
 1) Tener instalado un **cliente SSH** en la maquina desde la cual nos vamos a conectar a un **servidor SSH**.
+
 2) Ir a la consola donde se pueda ejecutar el comando **SSH **y ejecutar `ssh-keygen -b 4096 -t rsa`, esto generará una llave pública.  Presionaríamos **[Enter]** un total de tres (3) veces, solo lo presionamos no escribimos nada más hasta que nos diga un mensaje preguntandonos si esta bien crear el archivo con esos parametros y le diremos que si.
+
 3) Ejecutaremos el comando **ssh-copy-id root@10.10.0.5** para compartir nuestra llave pública con el servidor,  donde **root** es el usuario ssh y **10.10.0.5** es el servidor remoto que queremos que guarde nuestra llave pública. Probemos si de veras todo funcionó 100% OK. Para probar, ponemos: **ssh root@10.10.0.5** y deberia poder accerder a servidor sinq ue te pide clave **ssh**.
