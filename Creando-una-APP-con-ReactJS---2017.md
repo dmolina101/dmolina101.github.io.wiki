@@ -13,4 +13,9 @@ Una vez instalado puedes inicializar el proyecto:
 Con este simple gesto tendrás configurado JavaScript ES6 con React, Webpack, Babel y Eslint, nada de instalar dependencias, ni de crear tareas. Está todo listo para ejecutar el servidor de desarrollo, y probar la aplicación:
 
 `cd MyWebApp`
+
 `npm start`
+
+Con el servidor corriendo, dirígete a la url 127.0.0.1:3000 para ver la aplicación en funcionamiento
+
+https://miguelgomez.io/react/tutorial-react-js-introduccion/
